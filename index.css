@@ -1,0 +1,62 @@
+body {
+  margin: 0;
+  font-family: Inter, sans-serif;
+  background: #f4f6f9;
+}
+
+.app-title {
+  text-align: center;
+  padding: 15px;
+}
+
+.dashboard {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+
+.panel {
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0px 0px 8px rgba(0,0,0,0.1);
+}
+
+.left-panel {
+  width: 65%;
+}
+
+.right-panel {
+  width: 35%;
+}
+
+input, textarea {
+  width: 100%;
+  margin-top: 4px;
+  margin-bottom: 12px;
+  padding: 8px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  font-family: Inter, sans-serif;
+}
+
+.radio-group {
+  margin-bottom: 10px;
+}
+
+button {
+  background: #1976d2;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #125ea8;
+}
+
+.ai-response {
+  margin-top: 15px;
+}
